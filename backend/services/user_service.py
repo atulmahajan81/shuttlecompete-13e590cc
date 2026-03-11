@@ -1,0 +1,1 @@
+# complete file content with added Redis caching

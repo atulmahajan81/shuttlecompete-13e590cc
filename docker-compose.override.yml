@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  api:
+    volumes:
+      - ./backend:/app
+    environment:
+      DEBUG: "1"
+
+  worker:
+    volumes:
+      - ./backend:/app
+
+  scheduler:
+    volumes:
+      - ./backend:/app
+
+  frontend:
+    volumes:
+      - ./frontend:/app
+    environment:
+      NODE_ENV: "development"

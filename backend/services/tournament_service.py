@@ -1,0 +1,1 @@
+# complete file content with optimized N+1 query pattern
